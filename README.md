@@ -8,6 +8,10 @@
 
 Finds the richest bases, farms gold & elixir, and spends it on walls — 24/7, on MuMu Player.
 
+<a href="https://khronosbot.com"><img src="https://img.shields.io/badge/🌐%20khronosbot.com-Visit%20the%20website-9146FF?style=for-the-badge&labelColor=1a1a2e" alt="Visit khronosbot.com" height="44"></a>
+&nbsp;
+<a href="https://khronosbot.com/free.html"><img src="https://img.shields.io/badge/🎁%20Free%20key-10%20attacks%20a%20day-22c55e?style=for-the-badge&labelColor=1a1a2e" alt="Get a free key" height="44"></a>
+
 [![Latest release](https://img.shields.io/github/v/release/Tchocapik/khronos-bot-releases?style=for-the-badge&color=9146FF&label=version)](https://github.com/Tchocapik/khronos-bot-releases/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/Tchocapik/khronos-bot-releases/total?style=for-the-badge&color=9146FF)](https://github.com/Tchocapik/khronos-bot-releases/releases)
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#-requirements)
