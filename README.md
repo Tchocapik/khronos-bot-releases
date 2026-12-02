@@ -13,9 +13,9 @@ Finds the richest bases, farms gold & elixir, and spends it on walls — 24/7, o
 [![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](#-requirements)
 [![Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ceFTuYJTcD)
 
-**[🌐 Website](https://khronosbot.netlify.app)** &nbsp;·&nbsp;
+**[🌐 Website](https://khronosbot.com)** &nbsp;·&nbsp;
 **[⬇️ Download](https://github.com/Tchocapik/khronos-bot-releases/releases/latest/download/KhronosBot-Setup.exe)** &nbsp;·&nbsp;
-**[🎁 Free key](https://khronosbot.netlify.app/free.html)** &nbsp;·&nbsp;
+**[🎁 Free key](https://khronosbot.com/free.html)** &nbsp;·&nbsp;
 **[💬 Discord](https://discord.gg/ceFTuYJTcD)**
 
 <br>
@@ -57,8 +57,8 @@ Tablet mode, resolution **1600×900**, ADB enabled (Settings → Other). No root
 Grab **[KhronosBot-Setup.exe](https://github.com/Tchocapik/khronos-bot-releases/releases/latest/download/KhronosBot-Setup.exe)** and run the installer.
 
 **3. Get a key**
-- 🎁 **Free** — connect Discord on **[the free page](https://khronosbot.netlify.app/free.html)** and get your key instantly.
-- 💎 **Premium** — pick a plan on **[the website](https://khronosbot.netlify.app/#pricing)**, your key is sent by DM right after payment.
+- 🎁 **Free** — connect Discord on **[the free page](https://khronosbot.com/free.html)** and get your key instantly.
+- 💎 **Premium** — pick a plan on **[the website](https://khronosbot.com/#pricing)**, your key is sent by DM right after payment.
 
 **4. Sign up and press Start**
 Open khronosBot → **SIGN UP** → choose a username + password → paste your key → **CREATE ACCOUNT**.
@@ -86,7 +86,7 @@ Every paid plan unlocks the full bot. Secure checkout by **Stripe**, plus the **
 
 <div align="center">
 <br>
-<a href="https://khronosbot.netlify.app/#pricing"><img src=".github/assets/site-pricing.png" alt="khronosBot pricing" width="760"></a>
+<a href="https://khronosbot.com/#pricing"><img src=".github/assets/site-pricing.png" alt="khronosBot pricing" width="760"></a>
 <br><br>
 </div>
 
@@ -106,7 +106,7 @@ Every paid plan unlocks the full bot. Secure checkout by **Stripe**, plus the **
 <details>
 <summary><b>Is there a free version?</b></summary>
 <br>
-Yes. Every Discord account can get one free key with <b>10 attacks per day</b>, reset every day at 06:00 (Paris time). Get it on <a href="https://khronosbot.netlify.app/free.html">the free page</a>.
+Yes. Every Discord account can get one free key with <b>10 attacks per day</b>, reset every day at 06:00 (Paris time). Get it on <a href="https://khronosbot.com/free.html">the free page</a>.
 </details>
 
 <details>
@@ -124,7 +124,7 @@ Yes. Open one khronosBot window per MuMu emulator. Each window keeps its own set
 <details>
 <summary><b>Where is the source code?</b></summary>
 <br>
-This repository only hosts the official installers. Always download khronosBot from here or from <a href="https://khronosbot.netlify.app">the website</a>, never from anywhere else.
+This repository only hosts the official installers. Always download khronosBot from here or from <a href="https://khronosbot.com">the website</a>, never from anywhere else.
 </details>
 
 ---
